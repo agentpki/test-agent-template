@@ -1,0 +1,20 @@
+{
+  "name": "AgentPKI test-agent-template",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-20-bookworm",
+  "postCreateCommand": "npm install",
+  "postAttachCommand": {
+    "server": "echo '\\n  Welcome. Try:  npm run demo:allow\\n         npm run demo:tamper\\n         npm run demo:revoked\\n'"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode"
+      ]
+    }
+  },
+  "remoteEnv": {
+    "DEMO_ISSUER": "https://demo.agentpki.dev",
+    "VERIFIER": "https://verify.agentpki.dev"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "@agentpki/test-agent-template",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal Node project for trying AgentPKI end-to-end. Fork in StackBlitz, Codespaces, or clone locally.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "demo:allow":   "node index.mjs allow",
+    "demo:tamper":  "node index.mjs tamper",
+    "demo:revoked": "node index.mjs revoked",
+    "demo:agent":   "node agent.mjs",
+    "demo:all":     "node index.mjs allow && node index.mjs tamper && node index.mjs revoked",
+    "test":         "npm run demo:all"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@agentpki/sdk": "^0.2.0"
+  },
+  "optionalDependencies": {
+    "@anthropic-ai/sdk": "^0.30.0"
+  },
+  "keywords": [
+    "agentpki",
+    "agent-identity",
+    "paseto",
+    "ed25519",
+    "rfc-9421"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agentpki/test-agent-template.git"
+  },
+  "homepage": "https://agentpki.dev",
+  "bugs": {
+    "url": "https://github.com/agentpki/test-agent-template/issues"
+  }
+}
