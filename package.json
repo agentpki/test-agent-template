@@ -6,6 +6,7 @@
   "type": "module",
   "main": "index.mjs",
   "scripts": {
+    "start":        "node index.mjs allow",
     "demo:allow":   "node index.mjs allow",
     "demo:tamper":  "node index.mjs tamper",
     "demo:revoked": "node index.mjs revoked",
