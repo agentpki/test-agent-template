@@ -17,7 +17,7 @@
     "node": ">=20.0.0"
   },
   "dependencies": {
-    "@agentpki/sdk": "^0.2.0"
+    "@agentpki/sdk": "^0.2.0-alpha.1"
   },
   "optionalDependencies": {
     "@anthropic-ai/sdk": "^0.30.0"
